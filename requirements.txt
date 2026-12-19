@@ -1,0 +1,5 @@
+# Model and training
+torch>=2.0.0
+
+# PPG-DaLiA preprocessing and evaluation
+numpy>=1.24.0
